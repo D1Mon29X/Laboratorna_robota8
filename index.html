@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>В кого більше число</title>
+  <link rel="stylesheet" href="lr8.css">
+</head>
+<body>
+  <div class="game">
+    <h2 id="playerName"></h2>
+
+    <div class="scores">
+      <p>Твій рахунок: <span id="playerScore">0</span></p>
+      <p>Комп’ютер: <span id="computerScore">0</span></p>
+    </div>
+
+    <div class="numbers">
+      <div>
+        <p>Твоє число:</p>
+        <span id="playerNum" class="num">-</span>
+      </div>
+      <div>
+        <p>Комп’ютер:</p>
+        <span id="computerNum" class="num">-</span>
+      </div>
+    </div>
+
+    <button id="playBtn">Кинути числа</button>
+    <p id="message"></p>
+  </div>
+
+  <script src="lr8.js"></script>
+</body>
+</html>
